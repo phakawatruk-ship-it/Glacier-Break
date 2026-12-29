@@ -1,0 +1,6 @@
+{
+  "name": "Glacier Break",
+  "description": "First-person 3D alpine ice skiing escape game with cracking glaciers, procedural visuals, spatial audio, and WebXR VR support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
